@@ -89,6 +89,7 @@ Outlook ingestion, dashboards, mobile apps, microservices, vector databases, Kub
 
 ## Progress and handoff
 
+- 2026-12-12 — Installed project-local TLC Spec Lean 3.4.0 from pinned upstream commit; bundled selftest passed (58 mutants killed). See [installation evidence and usage](docs/TLC-SPEC-LEAN.md). Next tooling action: invoke `$tlc-spec-lean` on an eligible feature when needed; F0 integration remains the next project action below.
 - 2026-12-12 — Public MIT repository created. Project scope and initial architecture established for planning.
 - 2026-12-12 — F0.2/F0.3 completed in [POC-001](experiments/POC-001/README.md): synthetic fixtures, pinned SDK, CLI contracts and real library probes. OCR native initialization failed; this is a documented feasibility blocker, not a passing OCR claim.
 - 2026-12-12 — Prepared one experimental ReceiptAgent, one skill and a Git-backed native import ZIP generator. Target contract is OpenBot 0.86.0; installed app metadata reports 0.88.0. No native import or provider call executed. Private sample directory is ignored and excluded from packaging.

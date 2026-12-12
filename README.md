@@ -91,6 +91,7 @@ See the [roadmap](ROADMAP.md) for tasks, exit criteria, evaluation metrics and t
 - [Roadmap](ROADMAP.md) — incremental scope, acceptance criteria and progress.
 - [Engineering decisions](docs/DECISIONS.md) — rationale, constraints and open choices.
 - [Agent working agreement](AGENTS.md) — how future coding sessions stay synchronized with the repository.
+- [TLC Spec Lean](docs/TLC-SPEC-LEAN.md) — project-local Codex skill, pinned source, usage and verification.
 
 These files are the project source of truth. Each increment should update the relevant documentation and include evidence of what was actually tested.
 
