@@ -1,0 +1,53 @@
+{
+  "scope": "local shell only",
+  "sdk": "11.0.101",
+  "buildExit": 0,
+  "buildMs": 1729.4282,
+  "cases": [
+    {
+      "name": "text",
+      "actualExit": 0,
+      "expectedExit": 0,
+      "localResult": "PASS",
+      "processMs": 681.6868
+    },
+    {
+      "name": "scan",
+      "actualExit": 0,
+      "expectedExit": 0,
+      "localResult": "PASS",
+      "processMs": 526.8171
+    },
+    {
+      "name": "sqlite",
+      "actualExit": 0,
+      "expectedExit": 0,
+      "localResult": "PASS",
+      "processMs": 350.4183
+    },
+    {
+      "name": "invalid-json",
+      "actualExit": 2,
+      "expectedExit": 2,
+      "localResult": "PASS",
+      "processMs": 769.3621
+    },
+    {
+      "name": "missing",
+      "actualExit": 3,
+      "expectedExit": 3,
+      "localResult": "PASS",
+      "processMs": 984.823
+    },
+    {
+      "name": "text-repeat",
+      "actualExit": 0,
+      "expectedExit": 0,
+      "localResult": "PASS",
+      "processMs": 508.6802
+    }
+  ],
+  "nativeOpenBotImport": "NOT TESTED",
+  "providerInvocation": "NOT TESTED",
+  "multimodalExtraction": "NOT TESTED"
+}
