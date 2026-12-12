@@ -1,3 +1,5 @@
 **/bin/
 **/obj/
 experiments/POC-001/output/
+# Local-only receipt samples and any derived private artifacts.
+experiments/POC-001/private-samples/

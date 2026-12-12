@@ -59,3 +59,10 @@ Complete the bounded technical feasibility PoC before implementing F1 product fe
 
 **Status:** Accepted for the experiment.
 Pin SDK 11.0.101 with roll-forward disabled in `global.json`; pin direct NuGet versions and retain the resolved hash-bearing graph in `experiments/POC-001/probe.lock.json`. Use JIT (`PublishAot=false`): native AOT and trimmed JSON serialization were not validated. The working PDF/image/SQLite results do not establish OCR support or cross-platform portability.
+
+## D011 — Native import preparation and multimodal-first evaluation
+
+**Status:** Accepted experimental scope; native execution NOT TESTED.
+Prepare exactly one ReceiptAgent and one minimal skill using the official OpenBot 0.86.0 agent-import v1 contract. Generate the ZIP from an explicit Git-commit allowlist, reusing unchanged F0.3 C# source, lock and synthetic documents. Do not copy private samples, credentials, binaries or runtime state. Provider/model/access settings remain an explicit post-import choice because the native manifest does not carry them. See the [versioned sources, import instructions and acceptance protocol](../experiments/POC-001/openbot/README.md).
+
+Evaluate native multimodal extraction before deterministic tool integration and before revisiting TesseractOCR. This changes the previous next action, not the recorded OCR failure. Keep native attachment interpretation, deterministic parsing, CLI error handling and eventual financial validation as separate claims. Local package generation/rehearsal cannot close F0.4. The installed app metadata reports 0.88.0, so no 0.86.0 runtime claim follows from this host. Real samples and all derivatives stay Git-ignored; synthetic fixtures remain the public acceptance data.

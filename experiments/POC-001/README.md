@@ -56,7 +56,7 @@ Observed negative cases: malformed JSON (2), unknown operation (3), missing PDF 
 
 Sources checked 2026-12-12: [PdfPig package](https://www.nuget.org/packages/PdfPig/0.1.16), [PDFtoImage package](https://www.nuget.org/packages/PDFtoImage/6.0.0), [TesseractOCR macOS instructions](https://www.nuget.org/packages/TesseractOCR/5.5.8), and installed NuGet manifests. `evidence/licenses.md` inventories the complete resolved graph; `probe.lock.json` records its hashes. PdfPig and TesseractOCR declare Apache-2.0; PDFtoImage, SkiaSharp and Microsoft.Data.Sqlite declare MIT. SQLite's upstream core is public domain; its NuGet package uses a license file. Wrapper licenses alone do not cover every bundled third-party native component.
 
-PDFtoImage brings bblanchon PDFium and SkiaSharp native assets; SkiaSharp.NativeAssets.macOS supplies libSkiaSharp, and SQLite supplies libe_sqlite3. These loaded successfully on this host. TesseractOCR includes Tesseract and Leptonica binaries; upstream explicitly requires matching external dependencies and suggests conda-forge. `evidence/native-dependencies.txt` records actual Mach-O architectures and linkage. The failure is reproducible with the model present; it is not evidence that .NET cannot run OCR on ARM64. Next bounded experiment: provision an isolated matching native dependency chain, retry Engine initialization and compare OCR text against the fixture, including the rendered scan. Do not introduce Python or system-wide library symlinks to hide this failure.
+PDFtoImage brings bblanchon PDFium and SkiaSharp native assets; SkiaSharp.NativeAssets.macOS supplies libSkiaSharp, and SQLite supplies libe_sqlite3. These loaded successfully on this host. TesseractOCR includes Tesseract and Leptonica binaries; upstream explicitly requires matching external dependencies and suggests conda-forge. `evidence/native-dependencies.txt` records actual Mach-O architectures and linkage. The failure is reproducible with the model present; it is not evidence that .NET cannot run OCR on ARM64. Superseded next action: evaluate native OpenBot multimodal extraction first using the [F0.4 preparation](openbot/README.md). Defer isolated native OCR provisioning until that evaluation provides evidence it is needed. Do not introduce Python or system-wide library symlinks to hide this failure.
 
 ## Latency and evidence limits
 
@@ -65,3 +65,7 @@ Each JSON success includes operation-only stopwatch time; each stderr contains p
 Reproduction was repeated on this host with cached NuGet packages. A new-machine locked install, complete native notice audit, OCR, broader fixtures, OpenBot invocation and end-to-end feasibility remain open. F0.2/F0.3 acceptance is complete; F0 overall is not.
 
 Observed final successful-operation timings (one sample each): generation 187 ms, PDF text extraction 154 ms, text/scan rasterization 250/217 ms, SQLite initial/repeat 27/17 ms. These exclude process startup. Re-running overwrites the evidence and may change these values.
+
+## F0.4 preparation
+
+See the [native OpenBot package and exact run protocol](openbot/README.md). One experimental agent and skill are versioned; the package reuses this probe and synthetic fixtures. Native import/invocation remain NOT TESTED. The local-only `private-samples/` directory is ignored. Historical F0.2/F0.3 evidence above remains unchanged.
