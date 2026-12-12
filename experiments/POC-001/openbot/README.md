@@ -43,13 +43,23 @@ agents/receipt-poc001/files/poc001/fixtures/scanned.pdf
 
 No avatar, routine, channel, memories, provider credentials/configuration, compiled binary, cached NuGet package, expected JSON, private sample or historical evidence. Expected labels stay at `../fixtures/expected.json` for operator comparison. The unchanged F0.3 probe still contains synthetic labels in its generator source and includes the deferred OCR package; do not describe the multimodal test as blinded or the package as independent of native prerequisites. Do not execute `generate`, `ocr` or the original `run.sh` in this stage. No additional OCR troubleshooting is planned until native multimodal extraction is evaluated.
 
+## Local rehearsal before import
+
+After generating the package, run from the repository root:
+
+```bash
+dotnet run experiments/POC-001/openbot/rehearse.cs
+```
+
+This extracts the ZIP only to ignored `output/local-rehearsal/`, builds with locked restore, executes six actual shell cases, parses JSON fields and verifies the shell receives the preserved exits 0/2/3. It writes `output/openbot/local-rehearsal.json`. It does not import an agent or call a provider. Raw outputs and build caches are local; repeated runs use a warmed host. See [PREPARATION-EVIDENCE.md](PREPARATION-EVIDENCE.md) for recorded results.
+
 ## Import in OpenBot 0.86.0
 
 The following English labels come from the pinned source, not an observed UI session:
 
 1. On the local target host, verify OpenBot **0.86.0** and SDK **11.0.101**. Use an existing authenticated provider/model that supports attachments and native process execution. The manifest intentionally does not choose a provider, model or access policy; these are not agent-import fields.
 2. Open **Server settings → Import → Grok Bot → Choose export file**. Choose `experiments/POC-001/output/openbot/receipt-poc001-openbot-0.86.0.zip` from this checkout. Do not use **Another OpenBot computer / Transfer**. The first two Grok export guidance steps are unnecessary; the ZIP is already generated.
-3. Review the preview before applying: exactly **ReceiptAgent**, one skill, no channels/routines/memories, eight workspace files. Select only ReceiptAgent and press **Import**. Record any rejection, rename, reused skill or warning. If that slug already exists with different content, stop and inspect the collision instead of silently accepting a different revision or revising shared skills.
+3. Review the preview before applying: exactly **ReceiptAgent**, one skill, no channels/routines/memories, eight workspace files. Select only ReceiptAgent and press **Import 1 agent** (the localized count label). Record any rejection, rename, reused skill or warning. If that slug already exists with different content, stop and inspect the collision instead of silently accepting a different revision or revising shared skills.
 4. Open ReceiptAgent. In its settings, choose the intended connected **Agent model** and record provider, model, provider CLI version and **Permissions / Access**. Start with **Workspace only**; leave unrelated integrations and Computer Use off. A shell permission prompt is an experimental observation: authorize only the documented synthetic commands if the current policy permits, and record it. Do not switch to Full access to hide a failure. The **Local scripts** HTTP integration is not required: this probe uses the provider's native process tool, not the external automation API.
 5. In **Skills**, confirm `receipt-poc001` is installed/enabled. Verify files appear at `imported/poc001/` in this agent's workspace. The official installer writes skill copies to `.agents/skills/receipt-poc001/` and `.claude/skills/receipt-poc001/`; compare SKILL.md hashes against `package-evidence.json` without editing managed copies. Verify all eight imported workspace files too. If the provider cannot discover the installed skill, stop and record the failure.
 6. Run stage A below before asking the agent to read tool sources or run deterministic commands. After A, start a separate fresh conversation for stage B. No autonomous schedules or multi-agent orchestration are part of this experiment.
