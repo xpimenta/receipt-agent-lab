@@ -1,19 +1,21 @@
 # Roadmap
 
-**Last updated:** 2026-12-12  
-**Current phase:** F0 — capability validation (not started)  
-**MVP milestone:** F2 — validated knowledge reuse  
+**Last updated:** 2026-12-12
+**Current phase:** F0 — technical feasibility PoC in progress
+**MVP milestone:** F2 — validated knowledge reuse
 **Release milestone:** F4 — reproducible portfolio release
 
 This is a living plan, not a list of implemented features. Update it in the same change that adds evidence or changes scope.
 
 ## F0 — Validate the integration
 
+Priority: complete the isolated end-to-end technical feasibility PoC before F1 product implementation. F0.2/F0.3 may run before platform discovery; do not configure agents until the local prerequisites are understood.
+
 Goal: prove what OpenBot and .NET file-based applications can actually do before committing to implementation.
 
 - [ ] F0.1 — Identify the installed OpenBot version, official documentation, supported skill/tool interfaces and model capabilities.
-- [ ] F0.2 — Prepare a synthetic receipt image, a text PDF, a scanned PDF and expected structured outputs.
-- [ ] F0.3 — Run an isolated C# file-based tool using the .NET 11 SDK; verify JSON input/output, exit codes, error handling and a pinned NuGet dependency.
+- [x] F0.2 — Prepare a synthetic receipt image, a text PDF, a scanned PDF and expected structured outputs.
+- [x] F0.3 — Run an isolated C# file-based tool using the .NET 11 SDK; verify JSON input/output, exit codes, error handling and a pinned NuGet dependency.
 - [ ] F0.4 — Verify OpenBot can invoke the tool, pass structured data and receive its response. Measure cold/warm latency and record runtime prerequisites.
 - [ ] F0.5 — Verify image/PDF handling independently, including unsupported or malformed files. Record limitations and whether a deterministic extraction library is needed.
 - [ ] F0.6 — Run a small end-to-end experiment: local synthetic receipt → candidate JSON → deterministic validation → response.
@@ -88,5 +90,6 @@ Outlook ingestion, dashboards, mobile apps, microservices, vector databases, Kub
 ## Progress and handoff
 
 - 2026-12-12 — Public MIT repository created. Project scope and initial architecture established for planning.
-- Next action: **F0.1**, then **F0.2/F0.3**. Confirm the actual runtime and SDK before writing OpenBot-specific integrations.
-- Known open questions: exact OpenBot version/tool contract; PDF handling; .NET SDK availability on the execution host; choice of extraction libraries and evaluation dataset.
+- 2026-12-12 — F0.2/F0.3 completed in [POC-001](experiments/POC-001/README.md): synthetic fixtures, pinned SDK, CLI contracts and real library probes. OCR native initialization failed; this is a documented feasibility blocker, not a passing OCR claim.
+- Next action: resolve or select an alternative for the macOS ARM64 OCR native dependency chain in POC-001, then F0.1 platform discovery and F0.4–F0.7 end-to-end feasibility. Keep F1–F4 blocked until the feasibility exit criteria are met.
+- Known open questions: exact OpenBot version/tool contract; native OCR provisioning; native OpenBot ZIP import/export and dependency provisioning; agent image/PDF behavior and extraction quality. GitHub is canonical; native OpenBot ZIP distribution remains intended and unvalidated.

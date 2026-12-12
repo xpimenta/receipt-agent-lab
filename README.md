@@ -2,7 +2,7 @@
 
 An open-source agentic AI project for receipt understanding, product recognition, and human-validated knowledge reuse.
 
-**Status:** Planning / F0 — capability validation. No functional processing pipeline has been verified yet.
+**Status:** Planning / F0 — capability validation. Local PDF/image/SQLite probes are verified in [POC-001](experiments/POC-001/README.md); OCR and the end-to-end agent pipeline remain unverified.
 
 ## Why this project?
 
@@ -72,7 +72,7 @@ git clone https://github.com/xpimenta/receipt-agent-lab.git
 cd receipt-agent-lab
 ```
 
-F0 will establish the tested OpenBot and .NET SDK versions, setup steps, supported file types and the first reproducible experiment.
+SDK 11.0.101 is pinned in `global.json`. Run `experiments/POC-001/run.sh` for the isolated F0.2/F0.3 probes; see its evidence and prerequisites before running. OpenBot integration and native ZIP packaging remain unvalidated. GitHub is the canonical source.
 
 ## Development milestones
 

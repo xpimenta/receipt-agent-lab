@@ -12,6 +12,7 @@ The repository is the source of truth. Do not rely on earlier chat sessions.
 ## Working agreement
 
 - Work incrementally on the next roadmap task. Discuss material scope or architecture changes before implementation.
+- Communicate with the operator in Brazilian Portuguese. Keep all technical artifacts, code, documentation and Git commits in English.
 - Keep the project independent, simple, open source and reproducible. Write code and documentation in English.
 - Prefer .NET file-based tools; use Python or other technology when evidence justifies it. Avoid unnecessary infrastructure.
 - Do not claim that agent inference or integration works without observed, reproducible evidence.

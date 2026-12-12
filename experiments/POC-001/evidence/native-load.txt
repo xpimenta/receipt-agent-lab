@@ -1,0 +1,1 @@
+Unable to load shared library '~/.nuget/packages/tesseractocr/5.5.8/runtimes/osx-arm64/native/libleptonica.6.dylib' or one of its dependencies. In order to help diagnose loading problems, consider setting the DYLD_PRINT_LIBRARIES environment variable:

@@ -1,0 +1,52 @@
+~/.nuget/packages/tesseractocr/5.5.8/runtimes/osx-arm64/native/libleptonica.6.dylib: Mach-O 64-bit dynamically linked shared library arm64
+~/.nuget/packages/tesseractocr/5.5.8/runtimes/osx-arm64/native/libleptonica.6.dylib:
+	@rpath/libleptonica.6.dylib (compatibility version 7.0.0, current version 7.0.0)
+	@rpath/libpng16.16.dylib (compatibility version 76.0.0, current version 76.0.0)
+	@rpath/libjpeg.8.dylib (compatibility version 8.0.0, current version 8.3.2)
+	@rpath/libgif.7.dylib (compatibility version 7.0.0, current version 7.2.0)
+	@rpath/libtiff.6.dylib (compatibility version 10.0.0, current version 10.0.0)
+	@rpath/libwebp.7.dylib (compatibility version 10.0.0, current version 10.0.0)
+	@rpath/libwebpmux.3.dylib (compatibility version 5.0.0, current version 5.2.0)
+	@rpath/libopenjp2.7.dylib (compatibility version 7.0.0, current version 2.5.4)
+	@rpath/libz.1.dylib (compatibility version 1.0.0, current version 1.3.2)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)
+~/.nuget/packages/tesseractocr/5.5.8/runtimes/osx-arm64/native/libtesseract.5.dylib: Mach-O 64-bit dynamically linked shared library arm64
+~/.nuget/packages/tesseractocr/5.5.8/runtimes/osx-arm64/native/libtesseract.5.dylib:
+	@rpath/libtesseract.5.dylib (compatibility version 6.0.0, current version 6.5.0)
+	@rpath/libleptonica.6.dylib (compatibility version 7.0.0, current version 7.0.0)
+	@rpath/libarchive.13.dylib (compatibility version 22.0.0, current version 22.11.0)
+	@rpath/libcurl.4.dylib (compatibility version 13.0.0, current version 13.0.0)
+	/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)
+	@rpath/libomp.dylib (compatibility version 5.0.0, current version 5.0.0)
+	@rpath/libc++.1.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1292.0.0)
+	/usr/lib/libc++abi.dylib (compatibility version 1.0.0, current version 904.4.0)
+~/.nuget/packages/skiasharp.nativeassets.macos/4.159.0/runtimes/osx/native/libSkiaSharp.dylib: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit dynamically linked shared library x86_64] [arm64]
+~/.nuget/packages/skiasharp.nativeassets.macos/4.159.0/runtimes/osx/native/libSkiaSharp.dylib (for architecture x86_64):	Mach-O 64-bit dynamically linked shared library x86_64
+~/.nuget/packages/skiasharp.nativeassets.macos/4.159.0/runtimes/osx/native/libSkiaSharp.dylib (for architecture arm64):	Mach-O 64-bit dynamically linked shared library arm64
+~/.nuget/packages/skiasharp.nativeassets.macos/4.159.0/runtimes/osx/native/libSkiaSharp.dylib (architecture x86_64):
+	@rpath/libSkiaSharp.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices (compatibility version 1.0.0, current version 1226.0.0)
+	/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa (compatibility version 1.0.0, current version 24.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/MetalKit.framework/Versions/A/MetalKit (compatibility version 1.0.0, current version 173.7.0)
+	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText (compatibility version 1.0.0, current version 877.4.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+~/.nuget/packages/skiasharp.nativeassets.macos/4.159.0/runtimes/osx/native/libSkiaSharp.dylib (architecture arm64):
+	@rpath/libSkiaSharp.dylib (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices (compatibility version 1.0.0, current version 1226.0.0)
+	/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa (compatibility version 1.0.0, current version 24.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/System/Library/Frameworks/Metal.framework/Versions/A/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/MetalKit.framework/Versions/A/MetalKit (compatibility version 1.0.0, current version 173.7.0)
+	/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText (compatibility version 1.0.0, current version 877.4.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)

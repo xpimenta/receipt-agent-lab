@@ -1,0 +1,12 @@
+generate exit=0 expected=0
+text exit=0 expected=0
+scan exit=0 expected=0
+render-text exit=0 expected=0
+render-scan exit=0 expected=0
+sqlite exit=0 expected=0
+sqlite-repeat exit=0 expected=0
+invalid-json exit=2 expected=2
+unknown exit=3 expected=3
+missing exit=3 expected=3
+malformed exit=3 expected=3
+ocr exit=3 expected=3

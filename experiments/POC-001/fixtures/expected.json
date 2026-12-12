@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "merchant": "SYNTHETIC MARKET",
+  "date": "2026-12-12",
+  "currency": "EUR",
+  "items": [
+    {
+      "description": "MILK",
+      "quantity": 2,
+      "unitPrice": 1.50,
+      "lineTotal": 3.00
+    },
+    {
+      "description": "BREAD",
+      "quantity": 1,
+      "unitPrice": 2.00,
+      "lineTotal": 2.00
+    }
+  ],
+  "total": 5.00
+}

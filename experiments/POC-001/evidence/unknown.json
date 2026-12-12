@@ -1,0 +1,1 @@
+{"status":"FAIL","error":"ArgumentException","detail":"System.ArgumentException: Unknown operation\n   at Program.\u003CMain\u003E$(String[] args) in <repo>/experiments/POC-001/probe.cs:line 31"}

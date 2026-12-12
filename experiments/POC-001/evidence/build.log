@@ -1,0 +1,6 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  probe.cs -> ~/Library/Application Support/dotnet/runfile/probe-4c1596ef22c5a1bfa95c0e440f99d49a73ce2380e667096a318e7c3f364394d7/bin/debug/probe.dll
+real 0.63
+user 0.56
+sys 0.11

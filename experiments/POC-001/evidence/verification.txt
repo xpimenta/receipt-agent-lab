@@ -1,0 +1,1 @@
+PASS: expected arithmetic, all PDF lines, image-only scan, render dimensions and JSON outputs. OS=macOS 27.0.1; architecture=Arm64
